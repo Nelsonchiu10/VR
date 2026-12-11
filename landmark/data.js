@@ -28,7 +28,14 @@ var APP_DATA = {
         "pitch": -0.4327856852957659,
         "fov": 1.2607808766146913
       },
-      "linkHotspots": [],
+      "linkHotspots": [
+        {
+          "yaw": -0.3318610850727026,
+          "pitch": 0.10678029547606371,
+          "rotation": 1.5707963267948966,
+          "target": "1-the-shards"
+        }
+      ],
       "infoHotspots": [
         {
           "yaw": -0.4566029887351313,
@@ -66,7 +73,20 @@ var APP_DATA = {
         "pitch": -0.5831169941221166,
         "fov": 1.325599857056214
       },
-      "linkHotspots": [],
+      "linkHotspots": [
+        {
+          "yaw": -2.9681610304592567,
+          "pitch": -0.4735881177403538,
+          "rotation": 1.5707963267948966,
+          "target": "2-tower-bridge"
+        },
+        {
+          "yaw": -2.9798963672283527,
+          "pitch": -0.33173766608376987,
+          "rotation": 4.71238898038469,
+          "target": "0-big-ben"
+        }
+      ],
       "infoHotspots": [
         {
           "yaw": -2.9394346620554277,
@@ -104,7 +124,20 @@ var APP_DATA = {
         "pitch": -0.07361194514713887,
         "fov": 1.325599857056214
       },
-      "linkHotspots": [],
+      "linkHotspots": [
+        {
+          "yaw": 3.1172435427124636,
+          "pitch": 0.06803928239188295,
+          "rotation": 4.71238898038469,
+          "target": "3-london-eye"
+        },
+        {
+          "yaw": -2.906625379463332,
+          "pitch": 0.07256747192480972,
+          "rotation": 4.71238898038469,
+          "target": "1-the-shards"
+        }
+      ],
       "infoHotspots": [
         {
           "yaw": 3.0812516158173278,
@@ -142,7 +175,20 @@ var APP_DATA = {
         "pitch": -0.12033231620813822,
         "fov": 1.325599857056214
       },
-      "linkHotspots": [],
+      "linkHotspots": [
+        {
+          "yaw": 1.3585385665718892,
+          "pitch": 0.057455799288000264,
+          "rotation": 0.7853981633974483,
+          "target": "4-sky-garden"
+        },
+        {
+          "yaw": 1.1288198335153794,
+          "pitch": 0.008339193228369624,
+          "rotation": 1.5707963267948966,
+          "target": "2-tower-bridge"
+        }
+      ],
       "infoHotspots": [
         {
           "yaw": 1.3884482178453563,
@@ -180,7 +226,14 @@ var APP_DATA = {
         "pitch": 0.28784738108038965,
         "fov": 1.325599857056214
       },
-      "linkHotspots": [],
+      "linkHotspots": [
+        {
+          "yaw": 1.1706586928081197,
+          "pitch": 0.4668311958635787,
+          "rotation": 3.9269908169872414,
+          "target": "3-london-eye"
+        }
+      ],
       "infoHotspots": [
         {
           "yaw": 1.276649392790313,
